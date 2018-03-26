@@ -9,6 +9,7 @@ Visualization Projects
 - Grid: https://www.stat.auckland.ac.nz/~paul/grid/grid.html | https://www.stat.auckland.ac.nz/~paul/Talks/gridfunc.pdf 
 - Existing Geoms: https://github.com/tidyverse/ggplot2/tree/master/man
 - Roxygen: https://github.com/klutometis/roxygen
+- Tutorial: https://github.com/tidyverse/ggplot2/blob/master/vignettes/extending-ggplot2.Rmd
 - Hadley: http://hadley.nz/
 
 Resources
